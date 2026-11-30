@@ -1,0 +1,17 @@
+{
+    "total_learners": 3000,
+    "total_courses": 60,
+    "total_transactions": 10000,
+    "active_learners": 3000,
+    "total_categories": 12,
+    "average_learner_age": 24.97,
+    "average_course_rating": 3.1,
+    "average_transactions_per_learner": 3.33,
+    "total_transaction_amount": 911323.47,
+    "average_spending_per_learner": 303.77,
+    "most_popular_category": "Data Science",
+    "most_popular_course_level": "Beginner",
+    "most_popular_course_type": "Free",
+    "first_transaction_date": "2025-01-01",
+    "last_transaction_date": "2025-12-30"
+}

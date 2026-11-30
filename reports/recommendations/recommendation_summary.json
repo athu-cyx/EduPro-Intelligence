@@ -1,0 +1,17 @@
+{
+    "total_learners": 3000,
+    "learners_with_recommendations": 3000,
+    "total_ranked_candidates": 170000,
+    "top_five_recommendations": 15000,
+    "learners_with_learning_paths": 3000,
+    "learning_path_courses": 7213,
+    "average_recommendation_score": 0.3998992364253245,
+    "similar_learner_neighbors": 30,
+    "weights": {
+        "ContentScore": 0.35,
+        "ClusterScore": 0.3,
+        "SimilarityScore": 0.2,
+        "RatingScore": 0.15
+    },
+    "already_enrolled_courses_excluded": true
+}

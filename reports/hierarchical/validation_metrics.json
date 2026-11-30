@@ -1,0 +1,16 @@
+{
+    "primary_algorithm": "K-Means",
+    "validation_algorithm": "Hierarchical",
+    "linkage_method": "Ward",
+    "distance_metric": "Euclidean",
+    "similarity_metric": "Cosine Similarity",
+    "training_learners": 1380,
+    "encoded_features": 22,
+    "cluster_count": 2,
+    "kmeans_silhouette_score": 0.37818088297037694,
+    "hierarchical_silhouette_score": 0.37677054672169313,
+    "kmeans_intra_cluster_similarity": 0.3723663967718511,
+    "hierarchical_intra_cluster_similarity": 0.3706788130785173,
+    "adjusted_rand_index": 0.994127617859477,
+    "higher_silhouette_algorithm": "K-Means"
+}

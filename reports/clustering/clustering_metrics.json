@@ -1,0 +1,20 @@
+{
+    "algorithm": "K-Means",
+    "selected_clusters": 2,
+    "elbow_candidate": 5,
+    "selection_method": "Maximum training silhouette",
+    "training_silhouette_score": 0.37818088297037694,
+    "all_assigned_silhouette_score": 0.34040677707113204,
+    "inertia": 7100.27628120565,
+    "total_learners": 3000,
+    "training_learners": 1380,
+    "assigned_learners": 3000,
+    "sparse_learners_assigned": 1620,
+    "unassigned_learners": 0,
+    "encoded_features": 22,
+    "pca_explained_variance_percent": [
+        41.30516056234178,
+        15.395572334985694
+    ],
+    "random_state": 42
+}

@@ -1,0 +1,522 @@
+{
+    "total_checks": 101,
+    "passed": 101,
+    "failed": 0,
+    "status": "PASS",
+    "checks": [
+        {
+            "check": "app.py",
+            "passed": true
+        },
+        {
+            "check": "requirements.txt",
+            "passed": true
+        },
+        {
+            "check": "src/data_loader.py",
+            "passed": true
+        },
+        {
+            "check": "src/data_cleaning.py",
+            "passed": true
+        },
+        {
+            "check": "src/eda.py",
+            "passed": true
+        },
+        {
+            "check": "src/feature_engineering.py",
+            "passed": true
+        },
+        {
+            "check": "src/preprocessing.py",
+            "passed": true
+        },
+        {
+            "check": "src/clustering.py",
+            "passed": true
+        },
+        {
+            "check": "src/hierarchical.py",
+            "passed": true
+        },
+        {
+            "check": "src/recommendation.py",
+            "passed": true
+        },
+        {
+            "check": "src/evaluation.py",
+            "passed": true
+        },
+        {
+            "check": "components/ui.py",
+            "passed": true
+        },
+        {
+            "check": "components/premium.py",
+            "passed": true
+        },
+        {
+            "check": "components/charts.py",
+            "passed": true
+        },
+        {
+            "check": "components/dashboard_data.py",
+            "passed": true
+        },
+        {
+            "check": ".streamlit/config.toml",
+            "passed": true
+        },
+        {
+            "check": "pages/01_Overview.py",
+            "passed": true
+        },
+        {
+            "check": "pages/02_Learner_Profile.py",
+            "passed": true
+        },
+        {
+            "check": "pages/03_Segmentation.py",
+            "passed": true
+        },
+        {
+            "check": "pages/04_Recommendations.py",
+            "passed": true
+        },
+        {
+            "check": "pages/05_Segment_Comparison.py",
+            "passed": true
+        },
+        {
+            "check": "models/kmeans.joblib",
+            "passed": true
+        },
+        {
+            "check": "models/preprocessor.joblib",
+            "passed": true
+        },
+        {
+            "check": "models/pca.joblib",
+            "passed": true
+        },
+        {
+            "check": "models/hierarchical_linkage.npy",
+            "passed": true
+        },
+        {
+            "check": "data/processed/learner_profiles.csv",
+            "passed": true
+        },
+        {
+            "check": "data/processed/segmented_learners.csv",
+            "passed": true
+        },
+        {
+            "check": "data/processed/course_recommendations.csv",
+            "passed": true
+        },
+        {
+            "check": "data/processed/personalized_learning_paths.csv",
+            "passed": true
+        },
+        {
+            "check": "reports/evaluation/evaluation_metrics.json",
+            "passed": true
+        },
+        {
+            "check": "reports/eda/eda_summary.json",
+            "passed": true
+        },
+        {
+            "check": "reports/clustering/clustering_metrics.json",
+            "passed": true
+        },
+        {
+            "check": "reports/hierarchical/validation_metrics.json",
+            "passed": true
+        },
+        {
+            "check": "reports/recommendations/recommendation_summary.json",
+            "passed": true
+        },
+        {
+            "check": "Total learners = 3000",
+            "passed": true
+        },
+        {
+            "check": "Total courses = 60",
+            "passed": true
+        },
+        {
+            "check": "Total transactions = 10000",
+            "passed": true
+        },
+        {
+            "check": "All transactions integrated",
+            "passed": true
+        },
+        {
+            "check": "No missing integrated values",
+            "passed": true
+        },
+        {
+            "check": "No duplicate integrated rows",
+            "passed": true
+        },
+        {
+            "check": "Valid transaction learner IDs",
+            "passed": true
+        },
+        {
+            "check": "Valid transaction course IDs",
+            "passed": true
+        },
+        {
+            "check": "Feature: TotalCourses",
+            "passed": true
+        },
+        {
+            "check": "Feature: AverageCoursesPerCategory",
+            "passed": true
+        },
+        {
+            "check": "Feature: EnrollmentFrequency",
+            "passed": true
+        },
+        {
+            "check": "Feature: PreferredCategory",
+            "passed": true
+        },
+        {
+            "check": "Feature: PreferredLevel",
+            "passed": true
+        },
+        {
+            "check": "Feature: AverageCourseRating",
+            "passed": true
+        },
+        {
+            "check": "Feature: AverageSpending",
+            "passed": true
+        },
+        {
+            "check": "Feature: DiversityScore",
+            "passed": true
+        },
+        {
+            "check": "Feature: LearningDepthIndex",
+            "passed": true
+        },
+        {
+            "check": "Every learner has a profile",
+            "passed": true
+        },
+        {
+            "check": "Unique learner profiles",
+            "passed": true
+        },
+        {
+            "check": "Active learner features complete",
+            "passed": true
+        },
+        {
+            "check": "Transaction aggregation is correct",
+            "passed": true
+        },
+        {
+            "check": "Spending aggregation is correct",
+            "passed": true
+        },
+        {
+            "check": "Feature matrix contains finite values",
+            "passed": true
+        },
+        {
+            "check": "Feature matrix learner count",
+            "passed": true
+        },
+        {
+            "check": "Training mask size",
+            "passed": true
+        },
+        {
+            "check": "K-Means model loaded",
+            "passed": true
+        },
+        {
+            "check": "All learners retained after segmentation",
+            "passed": true
+        },
+        {
+            "check": "Unique segment assignments",
+            "passed": true
+        },
+        {
+            "check": "Saved segments match model predictions",
+            "passed": true
+        },
+        {
+            "check": "Valid assigned clusters",
+            "passed": true
+        },
+        {
+            "check": "Hierarchical assignments cover training profiles",
+            "passed": true
+        },
+        {
+            "check": "Every learner has recommendations",
+            "passed": true
+        },
+        {
+            "check": "No duplicate recommendations",
+            "passed": true
+        },
+        {
+            "check": "All recommended courses exist",
+            "passed": true
+        },
+        {
+            "check": "No already enrolled courses recommended",
+            "passed": true
+        },
+        {
+            "check": "Complete recommendation candidate coverage",
+            "passed": true
+        },
+        {
+            "check": "All recommendation scores valid",
+            "passed": true
+        },
+        {
+            "check": "Four-component hybrid score formula",
+            "passed": true
+        },
+        {
+            "check": "Sequential recommendation ranking",
+            "passed": true
+        },
+        {
+            "check": "Recommendation scores ordered correctly",
+            "passed": true
+        },
+        {
+            "check": "Minimum five recommendations per learner",
+            "passed": true
+        },
+        {
+            "check": "Every learner has a learning path",
+            "passed": true
+        },
+        {
+            "check": "No duplicate learning path courses",
+            "passed": true
+        },
+        {
+            "check": "Learning paths remain within a category",
+            "passed": true
+        },
+        {
+            "check": "Valid learning path levels",
+            "passed": true
+        },
+        {
+            "check": "Learning path progression",
+            "passed": true
+        },
+        {
+            "check": "Learning path courses are eligible recommendations",
+            "passed": true
+        },
+        {
+            "check": "Metric available: silhouette_score",
+            "passed": true
+        },
+        {
+            "check": "Metric available: intra_cluster_similarity",
+            "passed": true
+        },
+        {
+            "check": "Metric available: personalized_precision_at_5",
+            "passed": true
+        },
+        {
+            "check": "Metric available: engagement_lift_proxy_percent",
+            "passed": true
+        },
+        {
+            "check": "Silhouette score range",
+            "passed": true
+        },
+        {
+            "check": "Intra-cluster similarity range",
+            "passed": true
+        },
+        {
+            "check": "Precision range",
+            "passed": true
+        },
+        {
+            "check": "Chronological train-test separation",
+            "passed": true
+        },
+        {
+            "check": "Evaluation transaction count",
+            "passed": true
+        },
+        {
+            "check": "Evaluation learners available",
+            "passed": true
+        },
+        {
+            "check": "Engagement lift correctly labeled as proxy",
+            "passed": true
+        },
+        {
+            "check": "Precision matches learner evaluation records",
+            "passed": true
+        },
+        {
+            "check": "Hit rate matches learner evaluation records",
+            "passed": true
+        },
+        {
+            "check": "Baseline hit rate matches records",
+            "passed": true
+        },
+        {
+            "check": "Engagement lift formula",
+            "passed": true
+        },
+        {
+            "check": "eda: required graphs generated",
+            "passed": true
+        },
+        {
+            "check": "clustering: required graphs generated",
+            "passed": true
+        },
+        {
+            "check": "hierarchical: required graphs generated",
+            "passed": true
+        },
+        {
+            "check": "evaluation: required graphs generated",
+            "passed": true
+        },
+        {
+            "check": "Source modules within 500-line limit",
+            "passed": true
+        }
+    ],
+    "oversized_source_files": [],
+    "dataset_summary": {
+        "total_learners": 3000,
+        "total_courses": 60,
+        "total_transactions": 10000,
+        "active_learners": 3000,
+        "total_categories": 12,
+        "average_learner_age": 24.97,
+        "average_course_rating": 3.1,
+        "average_transactions_per_learner": 3.33,
+        "total_transaction_amount": 911323.47,
+        "average_spending_per_learner": 303.77,
+        "most_popular_category": "Data Science",
+        "most_popular_course_level": "Beginner",
+        "most_popular_course_type": "Free",
+        "first_transaction_date": "2025-01-01",
+        "last_transaction_date": "2025-12-30"
+    },
+    "clustering_results": {
+        "algorithm": "K-Means",
+        "selected_clusters": 2,
+        "elbow_candidate": 5,
+        "selection_method": "Maximum training silhouette",
+        "training_silhouette_score": 0.37818088297037694,
+        "all_assigned_silhouette_score": 0.34040677707113204,
+        "inertia": 7100.27628120565,
+        "total_learners": 3000,
+        "training_learners": 1380,
+        "assigned_learners": 3000,
+        "sparse_learners_assigned": 1620,
+        "unassigned_learners": 0,
+        "encoded_features": 22,
+        "pca_explained_variance_percent": [
+            41.30516056234178,
+            15.395572334985694
+        ],
+        "random_state": 42
+    },
+    "hierarchical_results": {
+        "primary_algorithm": "K-Means",
+        "validation_algorithm": "Hierarchical",
+        "linkage_method": "Ward",
+        "distance_metric": "Euclidean",
+        "similarity_metric": "Cosine Similarity",
+        "training_learners": 1380,
+        "encoded_features": 22,
+        "cluster_count": 2,
+        "kmeans_silhouette_score": 0.37818088297037694,
+        "hierarchical_silhouette_score": 0.37677054672169313,
+        "kmeans_intra_cluster_similarity": 0.3723663967718511,
+        "hierarchical_intra_cluster_similarity": 0.3706788130785173,
+        "adjusted_rand_index": 0.994127617859477,
+        "higher_silhouette_algorithm": "K-Means"
+    },
+    "recommendation_results": {
+        "total_learners": 3000,
+        "learners_with_recommendations": 3000,
+        "total_ranked_candidates": 170000,
+        "top_five_recommendations": 15000,
+        "learners_with_learning_paths": 3000,
+        "learning_path_courses": 7213,
+        "average_recommendation_score": 0.3998992364253245,
+        "similar_learner_neighbors": 30,
+        "weights": {
+            "ContentScore": 0.35,
+            "ClusterScore": 0.3,
+            "SimilarityScore": 0.2,
+            "RatingScore": 0.15
+        },
+        "already_enrolled_courses_excluded": true
+    },
+    "evaluation_results": {
+        "evaluation_method": "Global chronological holdout",
+        "total_transactions": 10000,
+        "training_transactions": 7992,
+        "testing_transactions": 2008,
+        "actual_training_ratio": 0.7992,
+        "training_cutoff_date": "2025-10-17",
+        "first_testing_date": "2025-10-18",
+        "evaluation_clusters": 2,
+        "evaluation_elbow_candidate": 5,
+        "evaluation_training_learners": 1136,
+        "evaluation_active_learners": 2650,
+        "test_learners": 1141,
+        "skipped_no_training_history": 350,
+        "skipped_no_new_courses": 0,
+        "evaluated_learners": 791,
+        "silhouette_score": 0.37818088297037694,
+        "intra_cluster_similarity": 0.3723663967718511,
+        "hierarchical_silhouette_score": 0.37677054672169313,
+        "hierarchical_intra_cluster_similarity": 0.3706788130785173,
+        "adjusted_rand_index": 0.994127617859477,
+        "top_k": 5,
+        "personalized_precision_at_5": 0.04247787610619469,
+        "baseline_precision_at_5": 0.04298356510745891,
+        "personalized_hit_rate_at_5": 0.20101137800252844,
+        "baseline_hit_rate_at_5": 0.19848293299620734,
+        "engagement_lift_proxy_percent": 1.2738853503184653,
+        "absolute_hit_rate_lift_percentage_points": 0.25284450063211006,
+        "engagement_proxy_definition": "Relative improvement in future enrollment HitRate@5 compared with popularity baseline",
+        "actual_engagement_lift_measured": false,
+        "evaluation_limitations": [
+            "Enrollment transactions are an engagement proxy.",
+            "Evaluation excludes learners without prior history.",
+            "Previously enrolled courses are excluded.",
+            "Course rating timestamps are unavailable.",
+            "Course metadata is assumed available at prediction time.",
+            "Clustering scores are internal validation metrics."
+        ]
+    }
+}

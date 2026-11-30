@@ -1,0 +1,5 @@
+Algorithm,Cluster,Learners,IntraClusterSimilarity,ComparedPairs
+K-Means,0,925,0.29014931051480025,427350
+K-Means,1,455,0.7125462080895708,103285
+Hierarchical,0,453,0.7162402008995918,102378
+Hierarchical,1,927,0.2882515033510331,429201

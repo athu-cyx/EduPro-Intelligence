@@ -1,0 +1,61 @@
+﻿CourseID,CourseCategory,CourseType,CourseLevel,CourseRating,CourseName
+CR00001,Programming,Paid,Beginner,4.74,Python Basics
+CR00002,Programming,Free,Intermediate,2.43,Java Programming
+CR00003,Programming,Free,Beginner,3.85,C++ for Beginners
+CR00004,Programming,Free,Beginner,2.88,Advanced Python
+CR00005,Programming,Free,Beginner,1.28,Full Stack Development
+CR00006,Design,Paid,Advanced,2.72,Graphic Design Basics
+CR00007,Design,Free,Advanced,2.61,UI/UX Design
+CR00008,Design,Free,Advanced,1.52,Photoshop Mastery
+CR00009,Design,Free,Beginner,4.51,Web Design Fundamentals
+CR00010,Design,Free,Advanced,4.45,3D Modeling
+CR00011,Business,Paid,Intermediate,2.69,Entrepreneurship 101
+CR00012,Business,Paid,Advanced,3.64,Business Strategy
+CR00013,Business,Free,Advanced,2.0,Finance for Startups
+CR00014,Business,Free,Advanced,3.15,Sales Mastery
+CR00015,Business,Paid,Beginner,1.96,Leadership Essentials
+CR00016,Marketing,Free,Intermediate,4.72,Digital Marketing
+CR00017,Marketing,Free,Advanced,4.79,SEO Mastery
+CR00018,Marketing,Free,Advanced,2.01,Social Media Marketing
+CR00019,Marketing,Free,Advanced,2.98,Content Marketing
+CR00020,Marketing,Free,Intermediate,4.11,Email Marketing
+CR00021,Data Science,Free,Intermediate,3.6,Data Analysis with Python
+CR00022,Data Science,Free,Beginner,3.65,Data Visualization
+CR00023,Data Science,Free,Intermediate,3.02,Machine Learning Fundamentals
+CR00024,Data Science,Paid,Advanced,2.57,Big Data Analytics
+CR00025,Data Science,Paid,Beginner,3.74,Statistical Analysis
+CR00026,Machine Learning,Free,Intermediate,4.73,Intro to Machine Learning
+CR00027,Machine Learning,Free,Advanced,1.81,Neural Networks
+CR00028,Machine Learning,Paid,Advanced,3.89,Deep Learning
+CR00029,Machine Learning,Free,Beginner,1.13,Natural Language Processing
+CR00030,Machine Learning,Free,Intermediate,1.73,Reinforcement Learning
+CR00031,Cybersecurity,Free,Intermediate,1.91,Network Security
+CR00032,Cybersecurity,Free,Advanced,2.38,Ethical Hacking
+CR00033,Cybersecurity,Free,Intermediate,3.93,Cybersecurity Fundamentals
+CR00034,Cybersecurity,Paid,Intermediate,1.35,Data Encryption
+CR00035,Cybersecurity,Free,Beginner,4.94,Cyber Threat Intelligence
+CR00036,Project Management,Free,Beginner,4.68,Agile Project Management
+CR00037,Project Management,Free,Intermediate,3.45,Scrum Essentials
+CR00038,Project Management,Paid,Intermediate,4.84,Risk Management
+CR00039,Project Management,Paid,Advanced,1.23,Project Planning
+CR00040,Project Management,Paid,Beginner,1.51,Leadership in Projects
+CR00041,Finance,Paid,Beginner,2.47,Financial Accounting
+CR00042,Finance,Free,Intermediate,4.1,Investment Strategies
+CR00043,Finance,Free,Beginner,4.14,Corporate Finance
+CR00044,Finance,Paid,Intermediate,2.75,Personal Finance
+CR00045,Finance,Free,Advanced,1.59,Financial Modeling
+CR00046,Artificial Intelligence,Paid,Beginner,1.2,AI for Beginners
+CR00047,Artificial Intelligence,Paid,Intermediate,2.68,Natural Language Processing
+CR00048,Artificial Intelligence,Free,Beginner,3.64,AI Ethics
+CR00049,Artificial Intelligence,Paid,Intermediate,3.11,Deep Learning
+CR00050,Artificial Intelligence,Paid,Beginner,4.55,Computer Vision
+CR00051,Web Development,Paid,Advanced,1.3,HTML & CSS
+CR00052,Web Development,Free,Beginner,2.2,JavaScript Mastery
+CR00053,Web Development,Free,Advanced,2.67,React for Beginners
+CR00054,Web Development,Free,Beginner,3.32,Backend Development with Node.js
+CR00055,Web Development,Paid,Advanced,4.74,Full-Stack Web Development
+CR00056,Digital Marketing,Paid,Advanced,3.15,Google Ads Mastery
+CR00057,Digital Marketing,Paid,Advanced,3.89,SEO for E-commerce
+CR00058,Digital Marketing,Free,Beginner,4.44,Social Media Strategy
+CR00059,Digital Marketing,Free,Intermediate,4.66,Affiliate Marketing
+CR00060,Digital Marketing,Free,Beginner,2.14,Content Creation

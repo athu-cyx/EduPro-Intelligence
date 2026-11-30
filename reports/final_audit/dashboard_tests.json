@@ -1,0 +1,47 @@
+[
+    {
+        "test": "Overview",
+        "passed": true,
+        "errors": []
+    },
+    {
+        "test": "Learner Profile",
+        "passed": true,
+        "errors": []
+    },
+    {
+        "test": "Student Segmentation",
+        "passed": true,
+        "errors": []
+    },
+    {
+        "test": "Course Recommendations",
+        "passed": true,
+        "errors": []
+    },
+    {
+        "test": "Segment Comparison",
+        "passed": true,
+        "errors": []
+    },
+    {
+        "test": "Learner selection",
+        "passed": true,
+        "errors": []
+    },
+    {
+        "test": "Course Category filter",
+        "passed": true,
+        "errors": []
+    },
+    {
+        "test": "Course Level filter",
+        "passed": true,
+        "errors": []
+    },
+    {
+        "test": "Segment selection",
+        "passed": true,
+        "errors": []
+    }
+]

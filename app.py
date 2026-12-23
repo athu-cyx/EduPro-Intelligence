@@ -10,15 +10,21 @@ st.set_page_config(
 from components.premium import apply_premium_theme
 from components.dashboard_data import (
     get_profiles,
-    render_learner_selector
 )
 
 # Apply the stylesheet on every page and every rerun.
 apply_premium_theme()
+from components.student_search import polish, student_picker
+polish()
 
 try:
     profiles = get_profiles()
-except Exception as error:
+    from components.validation import validate_profiles
+    validate_profiles(profiles)
+except FileNotFoundError:
+    st.error("Learner profiles are unavailable. Restore segmented_learners.csv.")
+    st.stop()
+except (ValueError, KeyError) as error:
     st.error(f"Unable to load EduPro data: {error}")
     st.stop()
 
@@ -87,15 +93,13 @@ with st.sidebar:
     st.divider()
 
     st.markdown(
-        '<div class="ed-menu-label">LEARNER SELECTION</div>',
+        '<div class="ed-menu-label">STUDENT SEARCH</div>',
         unsafe_allow_html=True
     )
 
-    render_learner_selector(profiles)
+    student_picker(profiles)
 
-    st.caption(
-        "Explore personalized learner analytics."
-    )
+
 
     st.divider()
 
@@ -127,4 +131,11 @@ st.markdown("""
 </div>
 """, unsafe_allow_html=True)
 
-navigation.run()
+try:
+    navigation.run()
+except FileNotFoundError:
+    st.error("A required dataset or report is missing. Restore the processed files.")
+except (KeyError, ValueError) as error:
+    st.error(f"Check the selected page's data and columns: {error}")
+except PermissionError:
+    st.error("Read access to the project data is required.")

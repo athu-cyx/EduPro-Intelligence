@@ -55,6 +55,9 @@ c4.metric(
     f"{metrics['training_silhouette_score']:.3f}"
 )
 
+from components.evidence import cluster_panel
+cluster_panel(profiles, metrics)
+
 section("Interactive Cluster Visualization")
 
 assigned = profiles[

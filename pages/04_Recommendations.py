@@ -18,6 +18,9 @@ hero(
     f"Recommended learning opportunities for {user_id}"
 )
 
+from components.evidence import ranking_panel
+ranking_panel()
+
 c1, c2, c3 = st.columns(3)
 
 c1.metric(
